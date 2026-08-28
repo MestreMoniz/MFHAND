@@ -35,6 +35,16 @@ MFHAND/
 - [Arduino IDE](https://www.arduino.cc/en/software) para o firmware
 - Python (Jupyter) e/ou MATLAB para os notebooks e scripts de análise
 
+## Demonstração
+
+![Mão fechada](docs/media/hand_closed.png)
+*Mão MFHand montada, em posição fechada.*
+
+![Integração eletrónica](docs/media/electronics_integration.png)
+*PCB de controlo integrada com o sensor EMG e restante eletrónica.*
+
+📹 [Vídeo — MF Hand a abrir e a fechar](https://youtube.com/shorts/KwUKseReKhc)
+
 ## Agradecimentos
 
 Projeto desenvolvido no âmbito da dissertação de mestrado *"MF Hand - Desenvolvimento de uma Mão Protésica Mioelétrica Modular e de Baixo Custo"*, na **Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa**, sob orientação dos respetivos orientadores. Agradecimento aos orientadores pelo acompanhamento e sugestões ao longo do trabalho.
