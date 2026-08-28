@@ -35,7 +35,13 @@ MFHAND/
 - [Arduino IDE](https://www.arduino.cc/en/software) para o firmware
 - Python (Jupyter) e/ou MATLAB para os notebooks e scripts de análise
 
+## Agradecimentos
+
+Projeto desenvolvido no âmbito da dissertação de mestrado *"MF Hand - Desenvolvimento de uma Mão Protésica Mioelétrica Modular e de Baixo Custo"*, na **Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa**, sob orientação dos respetivos orientadores. Agradecimento aos orientadores pelo acompanhamento e sugestões ao longo do trabalho.
+
 ## Licença
 
-Este trabalho está licenciado sob **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
+O código, os designs de hardware (PCB, peças 3D) e os dados/notebooks deste repositório estão licenciados sob **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
 Podes usar, adaptar e partilhar este trabalho para fins **não comerciais**, desde que me identifiques como autor. Uso comercial requer autorização prévia — contacta-me. Ver [LICENSE](LICENSE) para o texto completo.
+
+O documento da dissertação (`docs/MFHAND.pdf`) segue adicionalmente os termos próprios estabelecidos pela Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, impressos no próprio documento — arquivo e divulgação institucional permitidos para fins educacionais e de investigação não-comerciais, com crédito ao autor e à instituição.
