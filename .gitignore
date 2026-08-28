@@ -1,0 +1,20 @@
+# Office/temp junk
+~$*
+*.bak
+#auto_saved_files#
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# KiCad backups
+*-bak/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+
+# Python
+__pycache__/
+*.pyc
